@@ -1,0 +1,162 @@
+:root {
+  /* Core Palette (Strictly aligned with todolist.md) */
+  --bg-cream: #FAF8F3;        /* 暖米白纸感主背景 */
+  --bg-card: #FFFFFF;         /* 卡片纯白/微白底色 */
+  --bg-forest-band: #2E422B;  /* 深森林绿色块横幅（项目经验分区） */
+  --text-forest: #2E422B;     /* 主标题与正文（深森林绿） */
+  --text-sage: #5C7A52;       /* 辅助文字/植物描边（鼠尾草绿） */
+  --accent-orange: #F29F3D;   /* 核心 CTA / 发送按钮 / 重点高亮（暖橘色） */
+  --accent-yellow: #F5B841;   /* 标签 / 徽章 / 次重点（芥末黄） */
+  --border-soft: #E5E0D5;     /* 柔和分割线与边框 */
+
+  /* Derived Organic Tints */
+  --bg-parchment: #F3EFE5;
+  --bg-sage-soft: #EBF0E6;
+  --bg-mustard-soft: #FBF1D6;
+  --bg-orange-soft: #FCECD8;
+  --text-muted: #6C7B65;
+  --shadow-editorial: 0 10px 30px -12px rgba(46, 66, 43, 0.08), 0 2px 8px -2px rgba(46, 66, 43, 0.04);
+  --shadow-card-hover: 0 16px 36px -14px rgba(46, 66, 43, 0.14), 0 4px 12px -4px rgba(46, 66, 43, 0.06);
+
+  /* Typography */
+  --font-serif: 'Noto Serif SC', 'Playfair Display', 'Songti SC', Georgia, serif;
+  --font-sans: 'PingFang SC', 'Inter', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--bg-cream);
+  color: var(--text-forest);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-cream);
+  color: var(--text-forest);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Subtle warm vintage paper texture */
+  background-image:
+    radial-gradient(rgba(92, 122, 82, 0.035) 1px, transparent 0),
+    radial-gradient(rgba(242, 159, 61, 0.025) 1px, transparent 0);
+  background-size: 32px 32px, 48px 48px;
+  background-position: 0 0, 16px 16px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  color: var(--text-forest);
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* Editorial Section Header */
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.section-header .section-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  transform: translateY(2px);
+}
+
+.section-header h2 {
+  font-size: 1.45rem;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.section-header .section-en {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--text-sage);
+  text-transform: uppercase;
+}
+
+/* Shared Tech / Category Pills */
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.tag-pill--sage {
+  background-color: var(--bg-sage-soft);
+  color: var(--text-forest);
+}
+
+.tag-pill--mustard {
+  background-color: var(--bg-mustard-soft);
+  color: #7D5A12;
+}
+
+.tag-pill--orange {
+  background-color: var(--bg-orange-soft);
+  color: #9A540E;
+}
+
+/* Focus Accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-orange);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 18px;
+  }
+}
