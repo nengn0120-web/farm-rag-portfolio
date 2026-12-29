@@ -13,8 +13,13 @@
 
 ### 1. 复古田园杂志风前端（Vue 3 + TypeScript + Vite）
 - **开场追胡萝卜动画**：纯轻量 CSS/SVG 动画，`localStorage` 记忆首次访问，支持右下角一键跳过与页脚随时重播。
+- <img width="1920" height="911" alt="dfb303026c933c3370247531a6935625" src="https://github.com/user-attachments/assets/9807f9f3-5fef-4c60-93c2-0d5387244908" />
+
 - **拱形手办画框 + 极简 RAG 对话框**：暖米白纸感底色（`#FAF8F3`）搭配深森绿（`#2E422B`）与暖橙点缀，内置 5 个高频预设引导问题，支持 SSE 实时打字机渲染。
+- <img width="1920" height="911" alt="9a958b62750be91e966003cebc6db17f" src="https://github.com/user-attachments/assets/3583087b-ada8-48f3-a2f6-ac04e80df194" />
+
 - **完整求职展示闭环**：涵盖「经历」「项目经验（深森绿横幅 + 详情架构弹窗）」「个人作品（真实视觉图集弹窗）」「关于我与联系（微信二维码弹窗、邮箱一键复制、PDF 简历下载）」。
+<img width="1920" height="911" alt="1aac40e718d6e73f79c052fb83ca96c7" src="https://github.com/user-attachments/assets/0ca24325-7e08-467c-ae73-96d6cfdf0a34" />
 
 ### 2. 轻量异步 RAG 后端（FastAPI + OpenAI 兼容 SSE）
 - **零重型模型依赖**：纯文本 Markdown 知识库驱动（`profile.md`、`projects.md`、`works.md`、`qa_style.md`），无需向量数据库或本地 Embedding 模型，单异步 Worker 内存占用低于 100MB；修改 `.md` 自动检测 `mtime` 热重载。
